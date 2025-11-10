@@ -1,0 +1,5 @@
+{
+  "name": "AI Video Script Visualizer",
+  "description": "An application that takes a video script, breaks it down into scenes, and uses AI to generate compelling visual concepts for each scene, helping creators visualize their storyboards.",
+  "requestFramePermissions": []
+}
